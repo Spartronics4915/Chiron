@@ -49,7 +49,7 @@ ipython-pygments-lexers==1.2.0
     # via ipython
 ipywidgets==8.1.9
     # via chiron-course
-jedi==0.20.1
+jedi==0.20.2
     # via ipython
 jupyter-client==8.10.0
     # via ipykernel
@@ -84,7 +84,7 @@ packaging==26.4
     #   robotpy-installer
 paramiko==5.1.0 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
     # via robotpy-installer
-parso==0.8.7
+parso==0.8.8
     # via jedi
 pexpect==4.9.0 ; sys_platform != 'emscripten' and sys_platform != 'win32'
     # via ipython
@@ -92,9 +92,9 @@ pillow==13.0.0
     # via matplotlib
 pint==0.26.2
     # via pyfrc
-pip==26.3 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
+pip==26.3.1 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
     # via robotpy-installer
-platformdirs==4.14.9
+platformdirs==4.14.10
     # via
     #   jupyter-core
     #   pint
