@@ -25,7 +25,7 @@ cryptography==51.0.1 ; platform_machine != 'armv7l' and platform_machine != 'rob
     # via paramiko
 cycler==0.12.1
     # via matplotlib
-debugpy==1.8.22
+debugpy==1.8.23
     # via ipykernel
 executing==2.3.0
     # via stack-data
@@ -94,7 +94,7 @@ pint==0.26.2
     # via pyfrc
 pip==26.3.1 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
     # via robotpy-installer
-platformdirs==4.14.10
+platformdirs==4.16.0
     # via
     #   jupyter-core
     #   pint
@@ -130,7 +130,7 @@ pyntcore==2026.2.2
     #   robotpy
     #   robotpy-halsim-gui
     #   wpilib
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via matplotlib
 pytest==9.2.0
     # via
