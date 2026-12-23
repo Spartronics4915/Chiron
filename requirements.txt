@@ -116,7 +116,7 @@ pyfrc==2026.0.3
     # via
     #   chiron-course
     #   robotpy
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers
