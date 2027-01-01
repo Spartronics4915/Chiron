@@ -37,7 +37,7 @@ fonttools==4.69.1
     # via matplotlib
 iniconfig==2.3.1
     # via pytest
-invoke==3.0.3 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
+invoke==3.0.4 ; platform_machine != 'armv7l' and platform_machine != 'roborio'
     # via paramiko
 ipykernel==7.4.0
     # via chiron-course
@@ -71,7 +71,7 @@ msvc-runtime==14.51.36231 ; sys_platform == 'win32'
     # via robotpy-native-wpiutil
 nest-asyncio2==1.7.4
     # via ipykernel
-numpy==2.5.5
+numpy==2.6.0
     # via
     #   chiron-course
     #   contourpy
@@ -244,7 +244,7 @@ typing-extensions==4.16.0
     #   jupyter-client
     #   pint
     #   robotpy-commands-v2
-wcwidth==0.9.6
+wcwidth==0.9.7
     # via prompt-toolkit
 widgetsnbextension==4.0.16
     # via ipywidgets
